@@ -5,12 +5,12 @@ Con este proyecto se puede gestionar, en una sola página, el control de una flo
 Menú principal:
 
 - solicitud  de taxis:
-	- Formalizar pedido taxi
-        - Finalizar pedido taxi
+* Formalizar pedido taxi
+* Finalizar pedido taxi
 - Control de taxis:
-        - Alta nuevos taxis
-        - Listado general de taxis
-        - Modificar datos taxis
+* Alta nuevos taxis
+* Listado general de taxis
+* Modificar datos taxis
 - Gestión caja
 
 
